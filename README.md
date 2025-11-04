@@ -9,7 +9,7 @@
 Repositorio personal con apuntes, ejercicios y ejemplos creados mientras sigo el curso **[Curso Python desde Cero](https://github.com/midudev/curso-python)** de [@midudev](https://github.com/midudev).
 
 <div align="center">
-  <a href="https://github.com/savaf">
+  <a href="https://github.com/midudev">
     <img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github" alt="GitHub">
   </a>
   <a href="https://x.com/midudev">
